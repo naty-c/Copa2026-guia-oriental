@@ -192,3 +192,71 @@ header p {
 
 .details-box.jp { border-left-color: var(--japan-red); }
 .details-box.kr { border-left-color: var(--korea-blue); }
+
+footer {
+    text-align: center;
+    margin-bottom: 24px;
+    padding: 20px 0;
+    border-bottom: 2px solid var(--border);
+}
+
+  footer p {
+    margin-top: 12px;
+    font-size: 10px;
+    font-weight: 60;
+  }
+
+  footer p i {
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    color: var(--text-light);
+  }
+
+  footer p i:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  } 
+
+  footer a {
+    text-decoration: none;
+    position: relative;
+  }
+
+  footer a:hover {
+    color: var(--japan-red);
+    border-bottom-color: var(--korea-blue);
+    cursor: pointer;
+  }
+
+  footer a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 0.125rem;
+    background-color: (--text-light);
+    transition: width 0.4s ease;
+    border-radius: 2px;
+  }
+
+  footer a:hover::after {
+    width: 100%;
+  }
+
+.official-source {
+    font-size: 12px;
+    color: var(--text-light);
+    margin-top: 12px;
+    display: block;
+}
+
+.official-source a {
+    color: var(--korea-blue);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.official-source a:hover {
+    text-decoration: underline;
+}
