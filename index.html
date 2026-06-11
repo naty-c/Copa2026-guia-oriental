@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa 2026 — Especial Oriental 🇯🇵 🇰🇷</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏆 Copa 2026 — Guia Oriental</h1>
+        <p>Aberturas, Encerramento e todos os passos de 🇯🇵 Japão e 🇰🇷 Coreia do Sul</p>
+    </header>
+
+    <div class="filters">
+        <div class="filter-btn active" onclick="filterTimeline('all', this)">Todos</div>
+        <div class="filter-btn" onclick="filterTimeline('jp', this)">🇯🇵 Japão</div>
+        <div class="filter-btn" onclick="filterTimeline('kr', this)">🇰🇷 Coreia</div>
+    </div>
+
+    <div class="timeline">
+        <!-- CARD 1: ABERTURA MEX -->
+        <div class="card" data-team="all">
+            <div class="card-header">
+                <span class="badge badge-abertura">🎬 Abertura</span>
+                <span class="date-time">11 Jun • 14:30</span>
+            </div>
+            <div class="match-title">Cerimônia de Abertura — México</div>
+            <div class="match-row">
+                <div class="venue">Estádio Azteca (Cid. do México)</div>
+            </div>
+            <div class="details-box">
+                Maná, J Balvin, Alejandro Fernández, Belinda e show com Shakira & Burna Boy ("Dai Dai").
+            </div>
+        </div>
+
+        <!-- CARD 2: COREIA 1 -->
+        <div class="card" data-team="kr">
+            <div class="card-header">
+                <span class="badge badge-kr">🇰🇷 Coreia do Sul</span>
+                <span class="date-time">11 Jun • 23:00</span>
+            </div>
+            <div class="match-title">Coreia do Sul 🇰🇷 vs 🇨🇿 Tchéquia</div>
+            <div class="match-row">
+                <div class="venue">Estádio Akron (Guadalajara)</div>
+                <div class="placar-container">
+                    <input type="number" min="0" class="score-input" id="m1_c" onchange="saveScore('m1_c', this.value)">
+                    <span class="x-sep">x</span>
+                    <input type="number" min="0" class="score-input" id="m1_f" onchange="saveScore('m1_f', this.value)">
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 3: ABERTURA CAN -->
+        <div class="card" data-team="all">
+            <div class="card-header">
+                <span class="badge badge-abertura">🎬 Abertura</span>
+                <span class="date-time">12 Jun • 14:30</span>
+            </div>
+            <div class="match-title">Cerimônia de Abertura — Canadá</div>
+            <div class="match-row">
+                <div class="venue">BMO Field (Toronto)</div>
+            </div>
+            <div class="details-box">
+                Alanis Morissette, Michael Bublé, Alessia Cara e mais.
+            </div>
+        </div>
+
+        <!-- CARD 4: ABERTURA EUA -->
+        <div class="card" data-team="all">
+            <div class="card-header">
+                <span class="badge badge-abertura">🎬 Abertura</span>
+                <span class="date-time">12 Jun • 20:30</span>
+            </div>
+            <div class="match-title">Cerimônia de Abertura — EUA</div>
+            <div class="match-row">
+                <div class="venue">SoFi Stadium (Los Angeles)</div>
+            </div>
+            <div class="details-box">
+                Katy Perry, Lisa (Blackpink), Future, Rema, Anitta e Tyla.
+            </div>
+        </div>
+
+        <!-- CARD 5: JAPÃO 1 -->
+        <div class="card" data-team="jp">
+            <div class="card-header">
+                <span class="badge badge-jp">🇯🇵 Japão</span>
+                <span class="date-time">14 Jun • 17:00</span>
+            </div>
+            <div class="match-title">Holanda 🇳🇱 vs 🇯🇵 Japão</div>
+            <div class="match-row">
+                <div class="venue">Dallas Stadium (Arlington)</div>
+                <div class="placar-container">
+                    <input type="number" min="0" class="score-input" id="m2_c" onchange="saveScore('m2_c', this.value)">
+                    <span class="x-sep">x</span>
+                    <input type="number" min="0" class="score-input" id="m2_f" onchange="saveScore('m2_f', this.value)">
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 6: COREIA 2 -->
+        <div class="card" data-team="kr">
+            <div class="card-header">
+                <span class="badge badge-kr">🇰🇷 Coreia do Sul</span>
+                <span class="date-time">18 Jun • 21:00</span>
+            </div>
+            <div class="match-title">México 🇲🇽 vs 🇰🇷 Coreia do Sul</div>
+            <div class="match-row">
+                <div class="venue">Estádio Akron (Guadalajara)</div>
+                <div class="placar-container">
+                    <input type="number" min="0" class="score-input" id="m3_c" onchange="saveScore('m3_c', this.value)">
+                    <span class="x-sep">x</span>
+                    <input type="number" min="0" class="score-input" id="m3_f" onchange="saveScore('m3_f', this.value)">
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 7: JAPÃO 2 -->
+        <div class="card" data-team="jp">
+            <div class="card-header">
+                <span class="badge badge-jp">🇯🇵 Japão</span>
+                <span class="date-time">20 Jun • 00:00</span>
+            </div>
+            <div class="match-title">Tunísia 🇹🇳 vs 🇯🇵 Japão</div>
+            <div class="match-row">
+                <div class="venue">Monterrey Stadium (Fuso de Sáb p/ Dom)</div>
+                <div class="placar-container">
+                    <input type="number" min="0" class="score-input" id="m4_c" onchange="saveScore('m4_c', this.value)">
+                    <span class="x-sep">x</span>
+                    <input type="number" min="0" class="score-input" id="m4_f" onchange="saveScore('m4_f', this.value)">
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 8: COREIA 3 -->
+        <div class="card" data-team="kr">
+            <div class="card-header">
+                <span class="badge badge-kr">🇰🇷 Coreia do Sul</span>
+                <span class="date-time">24 Jun • A def.</span>
+            </div>
+            <div class="match-title">África do Sul 🇿🇦 vs 🇰🇷 Coreia do Sul</div>
+            <div class="match-row">
+                <div class="venue">Monterrey Stadium (Guadalupe)</div>
+                <div class="placar-container">
+                    <input type="number" min="0" class="score-input" id="m5_c" onchange="saveScore('m5_c', this.value)">
+                    <span class="x-sep">x</span>
+                    <input type="number" min="0" class="score-input" id="m5_f" onchange="saveScore('m5_f', this.value)">
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 9: JAPÃO 3 -->
+        <div class="card" data-team="jp">
+            <div class="card-header">
+                <span class="badge badge-jp">🇯🇵 Japão</span>
+                <span class="date-time">25 Jun • 20:00</span>
+            </div>
+            <div class="match-title">Japão 🇯🇵 vs 🇸🇪 Suécia</div>
+            <div class="match-row">
+                <div class="venue">Dallas Stadium (Arlington)</div>
+                <div class="placar-container">
+                    <input type="number" min="0" class="score-input" id="m6_c" onchange="saveScore('m6_c', this.value)">
+                    <span class="x-sep">x</span>
+                    <input type="number" min="0" class="score-input" id="m6_f" onchange="saveScore('m6_f', this.value)">
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 10: ENCERRAMENTO -->
+        <div class="card" data-team="all">
+            <div class="card-header">
+                <span class="badge badge-encerramento">👑 Final</span>
+                <span class="date-time">19 Jul • 16:00</span>
+            </div>
+            <div class="match-title">Grande Final & Show do Intervalo</div>
+            <div class="match-row">
+                <div class="venue">MetLife Stadium (NY/NJ)</div>
+            </div>
+            <div class="details-box">
+                Show histórico no intervalo: <strong>Madonna, Shakira e BTS</strong> (Curadoria de Chris Martin via Global Citizen).
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
