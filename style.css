@@ -67,6 +67,8 @@ header p {
 }
 
 .timeline {
+    display: flex;
+    flex-direction: column;
     max-width: 600px;
     margin: 0 auto;
 }
@@ -79,6 +81,20 @@ header p {
     margin-bottom: 16px;
     box-shadow: 0 1px 3px rgba(0,0,0,0.02);
     transition: transform 0.2s;
+    order: 1;
+    transition: all 0.3s ease;
+}
+
+.card.concluido {
+    order: 2; 
+    opacity: 0.6; 
+    background: #f1f5f9; 
+    border-color: #cbd5e1;
+}
+
+.card.concluido .badge {
+    background: #cbd5e1 !important;
+    color: #475569 !important;
 }
 
 .card.hidden {
